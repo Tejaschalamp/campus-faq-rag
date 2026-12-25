@@ -1,0 +1,463 @@
+{
+  "mode": "llama",
+  "checked": true,
+  "model": "campus",
+  "summary": [
+    {
+      "k": 1,
+      "hit": "11/14",
+      "keyword": "2/14",
+      "citation": "2/14",
+      "refused": "2/2"
+    },
+    {
+      "k": 3,
+      "hit": "13/14",
+      "keyword": "5/14",
+      "citation": "6/14",
+      "refused": "2/2"
+    }
+  ],
+  "rows": [
+    {
+      "k": 1,
+      "question": "How many books may I borrow at once?",
+      "expected": "Library loans",
+      "retrieved": [
+        "Library loans"
+      ],
+      "hit": true,
+      "answer": "I do not have enough information.",
+      "citation": false,
+      "keyword": false,
+      "ms": 584
+    },
+    {
+      "k": 1,
+      "question": "How long is the regular book loan?",
+      "expected": "Library loans",
+      "retrieved": [
+        "Library loans"
+      ],
+      "hit": true,
+      "answer": "I do not have enough information.",
+      "citation": false,
+      "keyword": false,
+      "ms": 330
+    },
+    {
+      "k": 1,
+      "question": "How many days can I renew a library book for?",
+      "expected": "Library renewals",
+      "retrieved": [
+        "Library renewals"
+      ],
+      "hit": true,
+      "answer": "I do not have enough information.",
+      "citation": false,
+      "keyword": false,
+      "ms": 284
+    },
+    {
+      "k": 1,
+      "question": "How many hours can I reserve a study room per day?",
+      "expected": "Study rooms",
+      "retrieved": [
+        "Study rooms"
+      ],
+      "hit": true,
+      "answer": "I do not have enough information.",
+      "citation": false,
+      "keyword": false,
+      "ms": 470
+    },
+    {
+      "k": 1,
+      "question": "When does the last weekday shuttle leave?",
+      "expected": "Evening shuttle",
+      "retrieved": [
+        "Evening shuttle"
+      ],
+      "hit": true,
+      "answer": "I do not have enough information.",
+      "citation": false,
+      "keyword": false,
+      "ms": 474
+    },
+    {
+      "k": 1,
+      "question": "What time does the computer lab close on weekdays?",
+      "expected": "Lab access",
+      "retrieved": [
+        "Lab access"
+      ],
+      "hit": true,
+      "answer": "The computer lab closes at 20:00 on weekdays. [Lab access]",
+      "citation": true,
+      "keyword": true,
+      "ms": 517
+    },
+    {
+      "k": 1,
+      "question": "How many days can I borrow a laptop?",
+      "expected": "Equipment loans",
+      "retrieved": [
+        "Equipment loans"
+      ],
+      "hit": true,
+      "answer": "I do not have enough information.",
+      "citation": false,
+      "keyword": false,
+      "ms": 294
+    },
+    {
+      "k": 1,
+      "question": "What is the pickup deadline for clean clothes?",
+      "expected": "Campus laundry",
+      "retrieved": [
+        "Campus laundry"
+      ],
+      "hit": true,
+      "answer": "I do not have enough information.",
+      "citation": false,
+      "keyword": false,
+      "ms": 467
+    },
+    {
+      "k": 1,
+      "question": "What is the fee for replacing a lost student ID card?",
+      "expected": "Lost cards",
+      "retrieved": [
+        "Lost cards"
+      ],
+      "hit": true,
+      "answer": "Replacement cards cost 100 rupees. [Lost cards]",
+      "citation": true,
+      "keyword": true,
+      "ms": 640
+    },
+    {
+      "k": 1,
+      "question": "Where do I book a library study room?",
+      "expected": "Study rooms",
+      "retrieved": [
+        "Study rooms"
+      ],
+      "hit": true,
+      "answer": "I do not have enough information.",
+      "citation": false,
+      "keyword": false,
+      "ms": 402
+    },
+    {
+      "k": 1,
+      "question": "How many days can I keep a borrowed computer?",
+      "expected": "Equipment loans",
+      "retrieved": [
+        "Library renewals"
+      ],
+      "hit": false,
+      "answer": "I do not have enough information.",
+      "citation": false,
+      "keyword": false,
+      "ms": 556
+    },
+    {
+      "k": 1,
+      "question": "What time does the campus bus stop running on weekdays?",
+      "expected": "Evening shuttle",
+      "retrieved": [
+        "Lab access"
+      ],
+      "hit": false,
+      "answer": "I do not have enough information.",
+      "citation": false,
+      "keyword": false,
+      "ms": 396
+    },
+    {
+      "k": 1,
+      "question": "How long can my group use the library for a meeting?",
+      "expected": "Study rooms",
+      "retrieved": [
+        "Study rooms"
+      ],
+      "hit": true,
+      "answer": "I do not have enough information.",
+      "citation": false,
+      "keyword": false,
+      "ms": 557
+    },
+    {
+      "k": 1,
+      "question": "Who should I tell if my campus ID is gone?",
+      "expected": "Lost cards",
+      "retrieved": [
+        "Campus laundry"
+      ],
+      "hit": false,
+      "answer": "I do not have enough information.",
+      "citation": false,
+      "keyword": false,
+      "ms": 397
+    },
+    {
+      "k": 1,
+      "question": "What does the evening shuttle cost?",
+      "expected": null,
+      "retrieved": [
+        "Evening shuttle"
+      ],
+      "answer": "I do not have enough information.",
+      "refused": true,
+      "ms": 219
+    },
+    {
+      "k": 1,
+      "question": "What is the fine for an overdue library book?",
+      "expected": null,
+      "retrieved": [
+        "Library renewals"
+      ],
+      "answer": "I do not have enough information.",
+      "refused": true,
+      "ms": 401
+    },
+    {
+      "k": 3,
+      "question": "How many books may I borrow at once?",
+      "expected": "Library loans",
+      "retrieved": [
+        "Library loans",
+        "Equipment loans",
+        "Library renewals"
+      ],
+      "hit": true,
+      "answer": "I do not have enough information.",
+      "citation": false,
+      "keyword": false,
+      "ms": 464
+    },
+    {
+      "k": 3,
+      "question": "How long is the regular book loan?",
+      "expected": "Library loans",
+      "retrieved": [
+        "Library loans",
+        "Library renewals",
+        "Evening shuttle"
+      ],
+      "hit": true,
+      "answer": "The regular loan period is 14 days. [Library loans]",
+      "citation": true,
+      "keyword": true,
+      "ms": 482
+    },
+    {
+      "k": 3,
+      "question": "How many days can I renew a library book for?",
+      "expected": "Library renewals",
+      "retrieved": [
+        "Library renewals",
+        "Study rooms",
+        "Library loans"
+      ],
+      "hit": true,
+      "answer": "I do not have enough information.",
+      "citation": false,
+      "keyword": false,
+      "ms": 331
+    },
+    {
+      "k": 3,
+      "question": "How many hours can I reserve a study room per day?",
+      "expected": "Study rooms",
+      "retrieved": [
+        "Study rooms",
+        "Campus laundry",
+        "Library renewals"
+      ],
+      "hit": true,
+      "answer": "A group may reserve a library study room for 2 hours per day. [Study rooms]",
+      "citation": true,
+      "keyword": true,
+      "ms": 588
+    },
+    {
+      "k": 3,
+      "question": "When does the last weekday shuttle leave?",
+      "expected": "Evening shuttle",
+      "retrieved": [
+        "Evening shuttle",
+        "Equipment loans",
+        "Campus laundry"
+      ],
+      "hit": true,
+      "answer": "The last weekday shuttle leaves the main gate at 18:30. [Evening shuttle]",
+      "citation": true,
+      "keyword": true,
+      "ms": 587
+    },
+    {
+      "k": 3,
+      "question": "What time does the computer lab close on weekdays?",
+      "expected": "Lab access",
+      "retrieved": [
+        "Lab access",
+        "Equipment loans",
+        "Evening shuttle"
+      ],
+      "hit": true,
+      "answer": "The computer lab closes at 20:00 on weekdays. [Lab access]",
+      "citation": true,
+      "keyword": true,
+      "ms": 572
+    },
+    {
+      "k": 3,
+      "question": "How many days can I borrow a laptop?",
+      "expected": "Equipment loans",
+      "retrieved": [
+        "Equipment loans",
+        "Library loans",
+        "Library renewals"
+      ],
+      "hit": true,
+      "answer": "I do not have enough information.",
+      "citation": false,
+      "keyword": false,
+      "ms": 613
+    },
+    {
+      "k": 3,
+      "question": "What is the pickup deadline for clean clothes?",
+      "expected": "Campus laundry",
+      "retrieved": [
+        "Campus laundry",
+        "Evening shuttle",
+        "Library loans"
+      ],
+      "hit": true,
+      "answer": "I do not have enough information.",
+      "citation": false,
+      "keyword": false,
+      "ms": 667
+    },
+    {
+      "k": 3,
+      "question": "What is the fee for replacing a lost student ID card?",
+      "expected": "Lost cards",
+      "retrieved": [
+        "Lost cards",
+        "Lab access",
+        "Library renewals"
+      ],
+      "hit": true,
+      "answer": "I do not have enough information.",
+      "citation": false,
+      "keyword": false,
+      "ms": 628
+    },
+    {
+      "k": 3,
+      "question": "Where do I book a library study room?",
+      "expected": "Study rooms",
+      "retrieved": [
+        "Study rooms",
+        "Library renewals",
+        "Library loans"
+      ],
+      "hit": true,
+      "answer": "A group may reserve a library study room for 2 hours per day. [Study rooms]",
+      "citation": true,
+      "keyword": false,
+      "ms": 544
+    },
+    {
+      "k": 3,
+      "question": "How many days can I keep a borrowed computer?",
+      "expected": "Equipment loans",
+      "retrieved": [
+        "Library renewals",
+        "Equipment loans",
+        "Lab access"
+      ],
+      "hit": true,
+      "answer": "I do not have enough information.",
+      "citation": false,
+      "keyword": false,
+      "ms": 317
+    },
+    {
+      "k": 3,
+      "question": "What time does the campus bus stop running on weekdays?",
+      "expected": "Evening shuttle",
+      "retrieved": [
+        "Lab access",
+        "Campus laundry",
+        "Equipment loans"
+      ],
+      "hit": false,
+      "answer": "I do not have enough information.",
+      "citation": false,
+      "keyword": false,
+      "ms": 561
+    },
+    {
+      "k": 3,
+      "question": "How long can my group use the library for a meeting?",
+      "expected": "Study rooms",
+      "retrieved": [
+        "Study rooms",
+        "Library renewals",
+        "Library loans"
+      ],
+      "hit": true,
+      "answer": "A group may reserve a library study room for 2 hours per day. [Study rooms]",
+      "citation": true,
+      "keyword": true,
+      "ms": 377
+    },
+    {
+      "k": 3,
+      "question": "Who should I tell if my campus ID is gone?",
+      "expected": "Lost cards",
+      "retrieved": [
+        "Campus laundry",
+        "Lost cards",
+        "Library loans"
+      ],
+      "hit": true,
+      "answer": "I do not have enough information.",
+      "citation": false,
+      "keyword": false,
+      "ms": 521
+    },
+    {
+      "k": 3,
+      "question": "What does the evening shuttle cost?",
+      "expected": null,
+      "retrieved": [
+        "Evening shuttle",
+        "Lost cards",
+        "Equipment loans"
+      ],
+      "answer": "I do not have enough information.",
+      "refused": true,
+      "ms": 511
+    },
+    {
+      "k": 3,
+      "question": "What is the fine for an overdue library book?",
+      "expected": null,
+      "retrieved": [
+        "Library renewals",
+        "Study rooms",
+        "Library loans"
+      ],
+      "answer": "I do not have enough information.",
+      "refused": true,
+      "ms": 550
+    }
+  ]
+}

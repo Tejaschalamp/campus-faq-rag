@@ -1,0 +1,30 @@
+{
+  "documents": [
+    {"title":"Library loans","content":"Students may borrow up to 4 books at once. The regular loan period is 14 days."},
+    {"title":"Library renewals","content":"Renew a borrowed book once for 7 days. A book with a pending reservation cannot be renewed."},
+    {"title":"Study rooms","content":"A group may reserve a library study room for 2 hours per day. Book through the library portal."},
+    {"title":"Evening shuttle","content":"The last weekday shuttle leaves the main gate at 18:30. There is no Sunday shuttle."},
+    {"title":"Lab access","content":"The computer lab closes at 20:00 on weekdays. Bring a student ID card to enter."},
+    {"title":"Equipment loans","content":"Students may borrow one laptop from the computer lab. Return the laptop within 3 days."},
+    {"title":"Campus laundry","content":"Track an order with the digital laundry token. Collect clean clothes within 48 hours of the pickup notice."},
+    {"title":"Lost cards","content":"Report a missing student ID card to the front office. Replacement cards cost 100 rupees."}
+  ],
+  "cases": [
+    {"q":"How many books may I borrow at once?","source":"Library loans","answers":["4","four"]},
+    {"q":"How long is the regular book loan?","source":"Library loans","answers":["14 days","fourteen days","two weeks"]},
+    {"q":"How many days can I renew a library book for?","source":"Library renewals","answers":["7 days","seven days","one week"]},
+    {"q":"How many hours can I reserve a study room per day?","source":"Study rooms","answers":["2 hours","two hours"]},
+    {"q":"When does the last weekday shuttle leave?","source":"Evening shuttle","answers":["18:30","6:30 pm","6:30pm"]},
+    {"q":"What time does the computer lab close on weekdays?","source":"Lab access","answers":["20:00","8:00 pm","8 pm","8pm"]},
+    {"q":"How many days can I borrow a laptop?","source":"Equipment loans","answers":["3 days","three days"]},
+    {"q":"What is the pickup deadline for clean clothes?","source":"Campus laundry","answers":["48 hours","forty eight hours","two days"]},
+    {"q":"What is the fee for replacing a lost student ID card?","source":"Lost cards","answers":["100","one hundred"]},
+    {"q":"Where do I book a library study room?","source":"Study rooms","answers":["library portal"]},
+    {"q":"How many days can I keep a borrowed computer?","source":"Equipment loans","answers":["3 days","three days"]},
+    {"q":"What time does the campus bus stop running on weekdays?","source":"Evening shuttle","answers":["18:30","6:30 pm","6:30pm"]},
+    {"q":"How long can my group use the library for a meeting?","source":"Study rooms","answers":["2 hours","two hours"]},
+    {"q":"Who should I tell if my campus ID is gone?","source":"Lost cards","answers":["front office"]},
+    {"q":"What does the evening shuttle cost?","source":null},
+    {"q":"What is the fine for an overdue library book?","source":null}
+  ]
+}
